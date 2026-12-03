@@ -1,37 +1,44 @@
 # SLAED CMS
 
-[![PHP Version](https://img.shields.io/badge/PHP-8.4%2B-slateblue.svg)](https://www.php.net/)
-[![MariaDB](https://img.shields.io/badge/MariaDB-10.5.2%2B-1F305F.svg)](https://mariadb.org/)
-[![MySQL](https://img.shields.io/badge/MySQL-8.0.16%2B-00758F.svg)](https://www.mysql.com/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/SLAED-CMS/SLAED/blob/master/LICENSE)
+**A free system for building websites. Developed since 2005.**
 
-**Modular PHP Content Management System**
+With SLAED CMS you build a website and manage it in the browser, without programming.
+It suits a news site, a community with a forum or a company site.
 
-SLAED CMS runs on PHP 8.4+ with MariaDB or MySQL. It brings typed content, a forum, user groups with permissions,
-Markdown with pluggable editors, six interface languages, readable page addresses and updates from the admin panel
-that are verified by signature and rolled back on any failure.
+> [!IMPORTANT]
+> Version 8.0 «Phoenix» is in open alpha testing. Try it on a test site, not on a live one.
 
-## Flagship
+## What is inside
 
-**[SLAED-CMS/SLAED](https://github.com/SLAED-CMS/SLAED)** holds SLAED CMS 8.0 and every later version. New versions,
-issues and pull requests go there.
+- 16 ready sections for content: news, pages, files, a gallery, events, classifieds, jobs, reviews and more
+- A forum, user accounts and private messages
+- A site builder: change sections, menus and blocks right on the page, without HTML
+- Light and dark design that fits phones
+- Six languages: English, German, French, Polish, Russian and Ukrainian
+- Updates from the admin panel. If an update fails, the site returns to the previous version
 
-## Archive
+## Try it
 
-The earlier versions are archived and read only.
+1. [Download the alpha](https://slaed.net/slaed-8.0.0.zip), a ZIP of about 68 MB
+2. Check that your hosting has PHP 8.4 or newer and MySQL 8.0.16+ or MariaDB 10.5.2+
+3. Install it as the guide says: [in English](https://github.com/SLAED-CMS/SLAED/blob/master/INSTALL.md), [по-русски](https://github.com/SLAED-CMS/SLAED/blob/master/INSTALL.ru.md)
 
-| Repository | Contents |
-|------------|----------|
-| [SLAED-CMS-6.3](https://github.com/SLAED-CMS/SLAED-CMS-6.3) | SLAED CMS 6.3 and the history of development up to the tag `cut-8.0.0` |
-| [SLAED-CMS-6.2-Pro](https://github.com/SLAED-CMS/SLAED-CMS-6.2-Pro) | SLAED CMS 6.2 Pro, the release of 2019 |
+The source code lives in [SLAED-CMS/SLAED](https://github.com/SLAED-CMS/SLAED).
 
-## Links
+## Help
 
-- Website and forum: [slaed.net](https://slaed.net)
-- Discussions: [GitHub Discussions](https://github.com/SLAED-CMS/SLAED/discussions) (EN)
-- Documentation: [slaed.info](https://slaed.info) (EN), [slaed.de](https://slaed.de) (DE)
-- Video lessons: [youtube.com/@slaed-cms](https://www.youtube.com/@slaed-cms)
+- [Forum](https://slaed.net/forum) (RU)
+- [Discussions](https://github.com/SLAED-CMS/SLAED/discussions) (EN)
+- [Report a bug](https://github.com/SLAED-CMS/SLAED/issues)
+- [YouTube channel](https://www.youtube.com/@SLAED-CMS)
+
+## Old versions
+
+Versions 6.3 and 6.2 Pro are kept for history and get no more updates.
+
+- [SLAED CMS 6.3](https://github.com/SLAED-CMS/SLAED-CMS-6.3), its documentation: [slaed.info](https://slaed.info) (EN), [slaed.de](https://slaed.de) (DE)
+- [SLAED CMS 6.2 Pro](https://github.com/SLAED-CMS/SLAED-CMS-6.2-Pro)
 
 ---
 
-*SLAED CMS © 2005 - 2026 Eduard Laas. Released under MIT License.*
+SLAED CMS is free and open source under the MIT License. © 2005 - 2026 Eduard Laas.
