@@ -4,9 +4,22 @@
 
 With SLAED CMS you build a website and manage it in the browser, without programming.
 It suits a news site, a community with a forum or a company site.
+See it live: [slaed.net](https://slaed.net) runs on SLAED CMS 8.0.
 
 > [!IMPORTANT]
 > Version 8.0 «Phoenix» is in open alpha testing. Try it on a test site, not on a live one.
+> [Read the announcement](https://github.com/SLAED-CMS/SLAED/discussions/9)
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SLAED-CMS/.github/main/profile/images/site-dark.png">
+    <img src="https://raw.githubusercontent.com/SLAED-CMS/.github/main/profile/images/site-light.png" width="49%" alt="The home page of a fresh SLAED CMS 8.0 site">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SLAED-CMS/.github/main/profile/images/panel-dark.png">
+    <img src="https://raw.githubusercontent.com/SLAED-CMS/.github/main/profile/images/panel-light.png" width="49%" alt="The admin panel of a fresh SLAED CMS 8.0 site">
+  </picture>
+</p>
 
 ## What is inside
 
@@ -28,8 +41,9 @@ The source code lives in [SLAED-CMS/SLAED](https://github.com/SLAED-CMS/SLAED).
 ## Help
 
 - [Forum](https://slaed.net/forum) (RU)
+- [Common questions](https://github.com/SLAED-CMS/SLAED/discussions/categories/q-a) (EN)
 - [Discussions](https://github.com/SLAED-CMS/SLAED/discussions) (EN)
-- [Report a bug](https://github.com/SLAED-CMS/SLAED/issues)
+- [Report a bug](https://github.com/SLAED-CMS/SLAED/issues/new/choose)
 - [YouTube channel](https://www.youtube.com/@SLAED-CMS)
 
 ## Old versions
