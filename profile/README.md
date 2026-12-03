@@ -28,6 +28,7 @@ The earlier versions are archived and read only.
 ## Links
 
 - Website and forum: [slaed.net](https://slaed.net)
+- Discussions: [GitHub Discussions](https://github.com/SLAED-CMS/SLAED/discussions) (EN)
 - Documentation: [slaed.info](https://slaed.info) (EN), [slaed.de](https://slaed.de) (DE)
 - Video lessons: [youtube.com/@slaed-cms](https://www.youtube.com/@slaed-cms)
 
