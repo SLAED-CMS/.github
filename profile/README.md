@@ -24,12 +24,19 @@ Read the documentation: [slaed.info](https://slaed.info).
 
 ## What is inside
 
-- 16 ready sections for content: news, pages, files, a gallery, events, classifieds, jobs, reviews and more
-- A forum, user accounts and private messages
-- A site builder: change sections, menus and blocks right on the page, without HTML
-- Light and dark design that fits phones
-- Six languages: English, German, French, Polish, Russian and Ukrainian
-- Updates from the admin panel. If an update fails, the site returns to the previous version
+- [16 ready sections for content](https://slaed.info/ready-types.html): news, pages, files, a gallery, events, classifieds, jobs, reviews and more
+- A [forum](https://slaed.info/forum.html), [user accounts](https://slaed.info/users.html) and [private messages](https://slaed.info/private-messages.html)
+- A [site builder](https://slaed.info/site-builder.html): change sections, menus and blocks right on the page, without HTML
+- [Light and dark design](https://slaed.info/look-and-branding.html) that fits phones
+- [Six languages](https://slaed.info/language-editor.html): English, German, French, Polish, Russian and Ukrainian
+- [Updates from the admin panel](https://slaed.info/upgrade.html). If an update fails, the site returns to the previous version
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SLAED-CMS/SLAED/master/website/en/assets/img/shots/site-builder-night.webp">
+    <img src="https://raw.githubusercontent.com/SLAED-CMS/SLAED/master/website/en/assets/img/shots/site-builder.webp" width="100%" alt="The site builder of SLAED CMS with the home page open">
+  </picture>
+</p>
 
 ## Try it
 
@@ -37,7 +44,14 @@ Read the documentation: [slaed.info](https://slaed.info).
 2. Check that your hosting has PHP 8.4 or newer and MySQL 8.0.16+ or MariaDB 10.5.2+
 3. Install it as the guide says: [in English](https://github.com/SLAED-CMS/SLAED/blob/master/INSTALL.md), [по-русски](https://github.com/SLAED-CMS/SLAED/blob/master/INSTALL.ru.md), or [step by step](https://slaed.info/installation.html)
 
+## For developers
+
 The source code lives in [SLAED-CMS/SLAED](https://github.com/SLAED-CMS/SLAED).
+
+- [Create a module](https://slaed.info/creating-modules.html)
+- [Make a theme](https://slaed.info/custom-themes.html)
+- [Write a block](https://slaed.info/block-development.html)
+- [Use the REST API](https://slaed.info/rest-api.html)
 
 ## Help
 
