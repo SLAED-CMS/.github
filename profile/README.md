@@ -48,7 +48,7 @@ To install it on your own hosting:
 
 1. [Download the alpha](https://slaed.net/slaed-8.0.0.zip), a ZIP of about 68 MB
 2. Check that your hosting has PHP 8.4 or newer and MySQL 8.0.16+ or MariaDB 10.5.2+
-3. Install it as the guide says: [in English](https://github.com/SLAED-CMS/SLAED/blob/master/INSTALL.md), [по-русски](https://github.com/SLAED-CMS/SLAED/blob/master/INSTALL.ru.md), or [step by step](https://slaed.info/installation.html)
+3. Install it as the guide says: [in English](https://github.com/SLAED-CMS/SLAED/blob/master/INSTALL.md), [по-русски](https://github.com/SLAED-CMS/SLAED/blob/master/INSTALL.ru.md), or step by step in the documentation, [in English](https://slaed.info/installation.html) and [in German](https://slaed.de/installation.html)
 
 ## Move your site
 
@@ -77,13 +77,6 @@ The source code lives in [SLAED-CMS/SLAED](https://github.com/SLAED-CMS/SLAED).
 - [Discussions](https://github.com/SLAED-CMS/SLAED/discussions) (EN)
 - [Report a bug](https://github.com/SLAED-CMS/SLAED/issues/new/choose)
 - [YouTube channel](https://www.youtube.com/@SLAED-CMS)
-
-## Old versions
-
-Versions 6.3 and 6.2 Pro are kept for history and get no more updates.
-
-- [SLAED CMS 6.3](https://github.com/SLAED-CMS/SLAED-CMS-6.3), its documentation: [slaed.de/old](https://slaed.de/old/) (DE)
-- [SLAED CMS 6.2 Pro](https://github.com/SLAED-CMS/SLAED-CMS-6.2-Pro)
 
 ---
 
