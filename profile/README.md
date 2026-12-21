@@ -5,6 +5,7 @@
 With SLAED CMS you build a website and manage it in the browser, without programming.
 It suits a news site, a community with a forum or a company site.
 See it live: [slaed.net](https://slaed.net) runs on SLAED CMS 8.0.
+Try the panel without installing: [demo.slaed.info](https://demo.slaed.info), login `demo`, password `demo`, reset every hour.
 Read the documentation: [slaed.info](https://slaed.info).
 
 > [!IMPORTANT]
@@ -40,9 +41,23 @@ Read the documentation: [slaed.info](https://slaed.info).
 
 ## Try it
 
+The fastest way is the [public demo](https://demo.slaed.info): open its [admin panel](https://demo.slaed.info/admin.php) and sign in with the login `demo` and the password `demo`.
+The demo goes back to a clean copy every hour, so what you change there does not stay.
+
+To install it on your own hosting:
+
 1. [Download the alpha](https://slaed.net/slaed-8.0.0.zip), a ZIP of about 68 MB
 2. Check that your hosting has PHP 8.4 or newer and MySQL 8.0.16+ or MariaDB 10.5.2+
 3. Install it as the guide says: [in English](https://github.com/SLAED-CMS/SLAED/blob/master/INSTALL.md), [по-русски](https://github.com/SLAED-CMS/SLAED/blob/master/INSTALL.ru.md), or [step by step](https://slaed.info/installation.html)
+
+## Move your site
+
+Already have a website? The [migration tool](https://github.com/SLAED-CMS/slaed-migration) moves it to SLAED CMS 8.
+One PHP script guides you through the transfer in the browser, and you review the counts before anything is imported.
+
+- It takes sites from 14 platforms: WordPress, Joomla, Drupal, DataLife Engine, 1C-Bitrix, MODX Revolution, TYPO3, Evolution CMS, October CMS, InstantCMS, Squarespace, Tilda, Wix and uCoz
+- [Download the tool](https://github.com/SLAED-CMS/slaed-migration/releases/latest/download/slaed-migration.zip) and read the [migration guide](https://github.com/SLAED-CMS/slaed-migration/blob/main/INSTALL.md)
+- Back up the old site first and rehearse the move on a test site
 
 ## For developers
 
