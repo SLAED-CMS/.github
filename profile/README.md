@@ -6,7 +6,7 @@ With SLAED CMS you build a website and manage it in the browser, without program
 It suits a news site, a community with a forum or a company site.
 See it live: [slaed.net](https://slaed.net) runs on SLAED CMS 8.0.
 Try the panel without installing: [demo.slaed.info](https://demo.slaed.info), login `demo`, password `demo`, reset every hour.
-Read the documentation: [slaed.info](https://slaed.info).
+Read the documentation: [slaed.info](https://slaed.info) in English, [slaed.de](https://slaed.de) in German.
 
 > [!IMPORTANT]
 > Version 8.0 «Phoenix» is in open alpha testing. Try it on a test site, not on a live one.
@@ -71,6 +71,7 @@ The source code lives in [SLAED-CMS/SLAED](https://github.com/SLAED-CMS/SLAED).
 ## Help
 
 - [Documentation](https://slaed.info) (EN)
+- [Dokumentation](https://slaed.de) (DE)
 - [Forum](https://slaed.net/forum) (RU)
 - [Common questions](https://github.com/SLAED-CMS/SLAED/discussions/categories/q-a) (EN)
 - [Discussions](https://github.com/SLAED-CMS/SLAED/discussions) (EN)
@@ -81,7 +82,7 @@ The source code lives in [SLAED-CMS/SLAED](https://github.com/SLAED-CMS/SLAED).
 
 Versions 6.3 and 6.2 Pro are kept for history and get no more updates.
 
-- [SLAED CMS 6.3](https://github.com/SLAED-CMS/SLAED-CMS-6.3), its documentation: [slaed.de](https://slaed.de) (DE)
+- [SLAED CMS 6.3](https://github.com/SLAED-CMS/SLAED-CMS-6.3), its documentation: [slaed.de/old](https://slaed.de/old/) (DE)
 - [SLAED CMS 6.2 Pro](https://github.com/SLAED-CMS/SLAED-CMS-6.2-Pro)
 
 ---
